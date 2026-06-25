@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="org.eclipse.egit.ui.internal.clone.GitSelectWizardPageWizardSel" value="1"/>
+	<list key="RepositorySelectionPage.UsedUris">
+		<item value="https://github.com/PSMRI/Universal_Benefits.git"/>
+	</list>
+	<list key="EGit.KnownHosts">
+		<item value="bitbucket.org"/>
+		<item value="git.eclipse.org"/>
+		<item value="github.com"/>
+	</list>
+	<section name="GitImportWizard">
+		<section name="GitImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="619"/>
+			<item key="DIALOG_Y_ORIGIN" value="142"/>
+			<item key="DIALOG_WIDTH" value="700"/>
+			<item key="DIALOG_HEIGHT" value="627"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.staging.StagingView">
+		<item key="MAIN_SASH_FORM_ORIENTATION_VERTICAL" value="false"/>
+		<item key="HORIZONTAL_SASH_FORM_WEIGHT" value="500,500"/>
+		<item key="STAGING_SASH_FORM_WEIGHT" value="500,500"/>
+		<item key="sortItemState" value="false"/>
+	</section>
+	<section name="GitCommitMessageComponent">
+		<list key="D:\ProjectVss\DIGIT\Piramal\Universal_Benefits\.git">
+			<item value="false"/>
+			<item value="priyankakiW &lt;priyanka.k@iworktech.com&gt;"/>
+			<item value="Merge branch &apos;features.benefitcreateupdate&apos; of https://github.com/PSMRI/Universal_Benefits into features.benefitcreateupdate&#x0A;&#x0A;# Conflicts:&#x0A;#&#x09;backend/application/src/main/java/digit/application/web/controllers/V1ApiController.java&#x0A;#&#x09;backend/application/src/main/resources/application.properties&#x0A;"/>
+			<item value="priyankakiW &lt;priyanka.k@iworktech.com&gt;"/>
+			<item value="4b6e7aaa2b0391bdf4e8ea20da98b7d4348eda44"/>
+			<item value="0"/>
+			<item value="false"/>
+			<item value="#"/>
+		</list>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.pull.PullResultDialog.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="334"/>
+		<item key="DIALOG_Y_ORIGIN" value="278"/>
+		<item key="DIALOG_WIDTH" value="1270"/>
+		<item key="DIALOG_HEIGHT" value="362"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+</section>

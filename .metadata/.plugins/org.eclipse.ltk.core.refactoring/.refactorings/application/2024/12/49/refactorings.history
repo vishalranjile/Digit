@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 2 elements from project &apos;application&apos;&#x0D;&#x0A;- Original project: &apos;application&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     V20241128180000__create_table.sql&#x0D;&#x0A;     V20241129180000__create_table.sql" description="Delete elements" element1="src/main/resources/db/migration/main/V20241129180000__create_table.sql" element2="src/main/resources/db/migration/main/V20241128180000__create_table.sql" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="2" stamp="1733142952486" subPackages="false" version="1.0"/>
+</session>

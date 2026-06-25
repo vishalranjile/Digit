@@ -1,0 +1,84 @@
+{
+	"info": {
+		"_postman_id": "c3dd7858-ee20-4941-ab79-5a97b3682a16",
+		"name": "Prod Scholarify",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37342414",
+		"_collection_link": "https://decode-2526.postman.co/workspace/Piramal~af0eb870-5870-45ea-9e6f-fd74bb187d59/collection/37342414-c3dd7858-ee20-4941-ab79-5a97b3682a16?action=share&source=collection_link&creator=37342414"
+	},
+	"item": [
+		{
+			"name": "Direct Disbursal Add",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "CgX_M9ZeUGJV7hHaAxSdup6W2D8y%RTNqBEtLKfbP3cYQvFs",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"data\": [\r\n    {\r\n      \"first_name\": \"Govind\",\r\n      \"last_name\": \"Vijay\",\r\n      \"amount\": 1800,\r\n      \"ifsc_code\": \"CNRB0002330\",\r\n      \"account_number\": \"2330120000180\",\r\n      \"mobile\": \"7688993150\",\r\n      \"email\": \"\",\r\n      \"scheme\": \"PB-BTR-2024-12-02-000725\",\r\n      \"uid\": \"399d0863-11c9-402d-869a-a3329b050ff2\"\r\n    }\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://admin.scholarlify.com/api/integration/direct_disbursals/add",
+					"protocol": "https",
+					"host": [
+						"admin",
+						"scholarlify",
+						"com"
+					],
+					"path": [
+						"api",
+						"integration",
+						"direct_disbursals",
+						"add"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Check Disbursal Status",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "CgX_M9ZeUGJV7hHaAxSdup6W2D8y%RTNqBEtLKfbP3cYQvFs",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://admin.scholarlify.com/api/integration/direct_disbursals/status?batch_id=123",
+					"protocol": "https",
+					"host": [
+						"admin",
+						"scholarlify",
+						"com"
+					],
+					"path": [
+						"api",
+						"integration",
+						"direct_disbursals",
+						"status"
+					],
+					"query": [
+						{
+							"key": "batch_id",
+							"value": "123"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

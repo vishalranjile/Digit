@@ -1,0 +1,609 @@
+{
+	"info": {
+		"_postman_id": "761fef0e-577f-4733-b0ac-938bd352d553",
+		"name": "Local",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37342414",
+		"_collection_link": "https://decode-2526.postman.co/workspace/Piramal~af0eb870-5870-45ea-9e6f-fd74bb187d59/collection/37342414-761fef0e-577f-4733-b0ac-938bd352d553?action=share&source=collection_link&creator=37342414"
+	},
+	"item": [
+		{
+			"name": "Customer",
+			"item": [
+				{
+					"name": "getCustomerById",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"RequestInfo\": {\r\n        \"apiId\": \"benefits-services\",\r\n        \"ver\": 1.0,\r\n        \"ts\": 1234,\r\n        \"action\": \"_create\",\r\n        \"did\": null,\r\n        \"key\": null,\r\n        \"msgId\": \"search with from and to values\",\r\n        \"authToken\": \"\",\r\n        \"userInfo\": {\r\n            \"id\": 24226,\r\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\r\n            \"userName\": \"amr001\",\r\n            \"name\": \"leela\",\r\n            \"mobileNumber\": \"9814424443\",\r\n            \"emailId\": \"leela@llgmail.com\",\r\n            \"type\": \"EMPLOYEE\",\r\n            \"active\": true,\r\n            \"roles\": [],\r\n            \"tenantId\": \"pb.amritsar\"\r\n        }\r\n    },\r\n    \"Customer\": {\r\n        \"id\": \"1\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9005/customer/v1/_get",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"customer",
+								"v1",
+								"_get"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Customer",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"RequestInfo\": {\r\n        \"apiId\": \"benefits-services\",\r\n        \"ver\": 1.0,\r\n        \"ts\": 1234,\r\n        \"action\": \"_create\",\r\n        \"did\": null,\r\n        \"key\": null,\r\n        \"msgId\": \"search with from and to values\",\r\n        \"authToken\": \"\",\r\n        \"userInfo\": {\r\n            \"id\": 24226,\r\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\r\n            \"userName\": \"amr001\",\r\n            \"name\": \"leela\",\r\n            \"mobileNumber\": \"9814424443\",\r\n            \"emailId\": \"leela@llgmail.com\",\r\n            \"type\": \"EMPLOYEE\",\r\n            \"active\": true,\r\n            \"roles\":[],\r\n            \"tenantId\": \"pb.amritsar\"\r\n        }\r\n    },\r\n    \"Customer\": {\r\n        \"name\": \"sohal mane\",\r\n        \"email\": \"sohal.j@example.com\",\r\n        \"phone\": \"8657540000\",\r\n        \"gender\": \"Male\",\r\n        \"order_id\": \"Order123654\",\r\n        \"transaction_id\": \"TRANS12345\",\r\n        \"submission_id\": \"SUBMISSION123\",\r\n        \"content_id\": \"CONTENT123\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9005/customer/v1/_upsert",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"customer",
+								"v1",
+								"_upsert"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CustomerByName",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"RequestInfo\": {\r\n        \"apiId\": \"benefits-services\",\r\n        \"ver\": 1.0,\r\n        \"ts\": 1234,\r\n        \"action\": \"_create\",\r\n        \"did\": null,\r\n        \"key\": null,\r\n        \"msgId\": \"search with from and to values\",\r\n        \"authToken\": \"\",\r\n        \"userInfo\": {\r\n            \"id\": 24226,\r\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\r\n            \"userName\": \"amr001\",\r\n            \"name\": \"leela\",\r\n            \"mobileNumber\": \"9814424443\",\r\n            \"emailId\": \"leela@llgmail.com\",\r\n            \"type\": \"EMPLOYEE\",\r\n            \"active\": true,\r\n            \"roles\": [],\r\n            \"tenantId\": \"pb.amritsar\"\r\n        }\r\n    },\r\n    \"Customer\": {\r\n        \"name\": \"Priyanka\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9005/customer/v1/_getbyName",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"customer",
+								"v1",
+								"_getbyName"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DeleteCustomerByID",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"RequestInfo\": {\r\n        \"apiId\": \"benefits-services\",\r\n        \"ver\": 1.0,\r\n        \"ts\": 1234,\r\n        \"action\": \"_create\",\r\n        \"did\": null,\r\n        \"key\": null,\r\n        \"msgId\": \"search with from and to values\",\r\n        \"authToken\": \"\",\r\n        \"userInfo\": {\r\n            \"id\": 24226,\r\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\r\n            \"userName\": \"amr001\",\r\n            \"name\": \"leela\",\r\n            \"mobileNumber\": \"9814424443\",\r\n            \"emailId\": \"leela@llgmail.com\",\r\n            \"type\": \"EMPLOYEE\",\r\n            \"active\": true,\r\n            \"roles\": [],\r\n            \"tenantId\": \"pb.amritsar\"\r\n        }\r\n    },\r\n    \"Customer\": {\r\n        \"id\": \"1\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9005/customer/v1/_deleteById",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"customer",
+								"v1",
+								"_deleteById"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Benefits",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"RequestInfo\": {\r\n        \"apiId\": \"benefits-services\",\r\n        \"ver\": null,\r\n        \"ts\": null,\r\n        \"action\": null,\r\n        \"did\": null,\r\n        \"key\": null,\r\n        \"msgId\": \"search with from and to values\",\r\n        \"authToken\": \"\",\r\n        \"userInfo\": {\r\n            \"id\": 242265,\r\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\r\n            \"userName\": \"amr001\",\r\n            \"name\": \"leela\",\r\n            \"mobileNumber\": \"9814424443\",\r\n            \"emailId\": \"leela@llgmail.com\",\r\n            \"type\": \"EMPLOYEE\",\r\n            \"active\": true,\r\n            \"tenantId\": \"pb.amritsar\"\r\n        }\r\n    },\r\n    \"Benefit\": {\r\n        \"benefitName\": \"Scheme3\",\r\n        \"benefitProvider\": \"Ministry of Agriculture\",\r\n        \"benefitDescription\": \"A scholarship for students who have demonstrated exceptional academic performance.\",\r\n        \"sponsors\": [\r\n            {\r\n                \"benefitSponsor\": \"ABC Foundation\",\r\n                \"sponsorEntity\": \"FOUNDATION\",\r\n                \"sponsorShare\": 50.00,\r\n                \"type\": \"PRIMARY\"\r\n            },\r\n            {\r\n                \"benefitSponsor\": \"XYZ Corporation\",\r\n                \"sponsorEntity\": \"CORPORATE\",\r\n                \"sponsorShare\": 50.00,\r\n                \"type\": \"SECONDARY\"\r\n            }\r\n        ],\r\n        \"status\": \"DRAFT\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/benefits/v1/_create",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"benefits",
+								"v1",
+								"_create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAll",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/benefits/v1/_getAll",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"benefits",
+								"v1",
+								"_getAll"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get applications bt b id",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"benefitId\":\"PB-BTR-2024-11-28-000635\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/benefits/v1/getApplicationsByBenefitId",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"benefits",
+								"v1",
+								"getApplicationsByBenefitId"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Search",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"SearchCriteria\" :{\r\n    \"name\": \"\",\r\n    \"valid_till\": \"\",\r\n    \"created_start\": null,\r\n    \"created_end\": null,\r\n    \"status\": \"active\",\r\n    \"page_no\": 0,\r\n    \"page_size\": 10,\r\n    \"sort_by\": \"benefit_name\"\r\n}\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/benefits/v1/_search",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"benefits",
+								"v1",
+								"_search"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Application",
+			"item": [
+				{
+					"name": "Direct Disbursals",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-api-key",
+								"value": "fg43grb6434egwf4dfgrd4GEsdfgsd",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"applicationId\":\"358a8c38-d182-464d-b98d-987695f6315b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/application/v1/direct_disbursals",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"application",
+								"v1",
+								"direct_disbursals"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Application",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/octet-stream",
+								"type": "text",
+								"disabled": true
+							},
+							{
+								"key": "Content-Type",
+								"value": "multipart/form-data",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "application",
+									"value": "{\n    \"RequestInfo\": {\n        \"apiId\": \"application-services\",\n        \"ver\": \"1.0.0\",\n        \"ts\": 218973218,\n        \"action\": \"add\",\n        \"did\": \"ASdassad\",\n        \"key\": \"Asd\",\n        \"msgId\": \"search with from and to values\",\n        \"authToken\": \"token\",\n        \"userInfo\": {\n            \"id\": 24226,\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807q\",\n            \"userName\": \"amr001\",\n            \"name\": \"leela\",\n            \"mobileNumber\": \"9814424443\",\n            \"emailId\": \"leela@llgmail.com\",\n            \"type\": \"EMPLOYEE\",\n            \"active\": true,\n            \"tenantId\": \"pb.amritsar\"\n        }\n    },\n    \"Application\": {\n        \"id\": null,\n        \"tenantId\": \"pb\",\n        \"applicationNumber\": null,\n        \"individualId\": \"IndUs-123\",\n        \"programCode\": \"PB-BTR-2024-12-02-000726\",\n        \"status\": null,\n        \"wfStatus\": null,\n        \"auditDetails\": null,\n        \"additionalDetails\": {},\n        \"orderId\": \"\",\n        \"transactionId\": \"\",\n        \"submissionId\": \"\",\n        \"contentId\": \"\",\n        \"applicant\": {\n            \"id\": \"applicant-544585522542\",\n            \"applicationId\": null,\n            \"studentName\": \"Test Student 14\",\n            \"fatherName\": \"Test Father14\",\n            \"samagraId\": \"samagra-001\",\n            \"currentSchoolName\": \"ABC High School\",\n            \"currentSchoolAddress\": \"123 Main St, City, State\",\n            \"currentSchoolAddressDistrict\": \"District 1\",\n            \"currentClass\": \"10\",\n            \"previousYearMarks\": \"85\",\n            \"studentType\": \"Regular\",\n            \"aadharLast4Digits\": \"1234\",\n            \"caste\": \"General\",\n            \"income\": \"50000\",\n            \"gender\": \"Male\",\n            \"age\": 15,\n            \"disability\": false\n        },\n         \"schema\": \"[{\\\"name\\\": \\\"firstName\\\", \\\"value\\\": \\\"Test14\\\"}, {\\\"name\\\": \\\"middleName\\\", \\\"value\\\": \\\"Father14\\\"}, {\\\"name\\\": \\\"lastName\\\", \\\"value\\\": \\\"Student11\\\"}, {\\\"name\\\": \\\"gender\\\", \\\"value\\\": \\\"female\\\"}, {\\\"name\\\": \\\"class\\\", \\\"value\\\": \\\"10\\\"}, {\\\"name\\\": \\\"annualIncome\\\", \\\"value\\\": \\\"49000.00\\\"}, {\\\"name\\\": \\\"caste\\\", \\\"value\\\": \\\"meghwal\\\"}, {\\\"name\\\": \\\"disabled\\\", \\\"value\\\": \\\"no\\\"}, {\\\"name\\\": \\\"state\\\", \\\"value\\\": \\\"Rajasthan\\\"}, {\\\"name\\\": \\\"studentType\\\", \\\"value\\\": \\\"hostler\\\"}, {\\\"name\\\": \\\"bankAccountHolderName\\\", \\\"value\\\": \\\"Test Student1\\\"}, {\\\"name\\\": \\\"bankName\\\", \\\"value\\\": \\\"State Bank of India\\\"}, {\\\"name\\\": \\\"bankAccountNumber\\\", \\\"value\\\": \\\"6389393939\\\"}, {\\\"name\\\": \\\"bankIfscCode\\\", \\\"value\\\": \\\"SBIN0016165\\\"}, {\\\"name\\\": \\\"previousClassMarks\\\", \\\"value\\\": \\\"60\\\"}, {\\\"name\\\": \\\"mobile\\\", \\\"value\\\": \\\"8600775434\\\"}, {\\\"name\\\": \\\"sportsParticipationLevel\\\", \\\"value\\\": \\\"district\\\"}, {\\\"name\\\": \\\"benefit_id\\\", \\\"value\\\": \\\"PB-BTR-2024-12-02-000726\\\"}]\"\n    }\n}\n07c00064-3e5b-4217-944d-44181c2e6b30",
+									"contentType": "application/json",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/priyanka.k/Downloads/in.gov.uidai-ADHAR-6106e5922e690091012c0df5eadcdefb (1).json"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:8080/application/v1/_create",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"application",
+								"v1",
+								"_create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Application Copy",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/octet-stream",
+								"type": "text",
+								"disabled": true
+							},
+							{
+								"key": "Content-Type",
+								"value": "multipart/form-data",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "application",
+									"value": "{\n    \"RequestInfo\": {\n        \"apiId\": \"application-services\",\n        \"ver\": \"1.0.0\",\n        \"ts\": 218973218,\n        \"action\": \"add\",\n        \"did\": \"ASdassad\",\n        \"key\": \"Asd\",\n        \"msgId\": \"search with from and to values\",\n        \"authToken\": \"token\",\n        \"userInfo\": {\n            \"id\": 24226,\n            \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\n            \"userName\": \"amr001\",\n            \"name\": \"leela\",\n            \"mobileNumber\": \"9814424443\",\n            \"emailId\": \"leela@llgmail.com\",\n            \"type\": \"EMPLOYEE\",\n            \"active\": true,\n            \"tenantId\": \"pb.amritsar\"\n        }\n    },\n    \"Application\": {\n        \"id\": null,\n        \"tenantId\": \"pb\",\n        \"applicationNumber\": null,\n        \"individualId\": \"IndUs-123\",\n        \"programCode\": \"PB-BTR-2024-12-02-000726\",\n        \"status\": null,\n        \"wfStatus\": null,\n        \"auditDetails\": null,\n        \"additionalDetails\": {},\n        \"orderId\": \"\",\n        \"transactionId\": \"\",\n        \"submissionId\": \"\",\n        \"contentId\": \"\",\n        \"applicant\": {\n            \"id\": \"applicant-28456454\",\n            \"applicationId\": null,\n            \"studentName\": \"Test Student 14\",\n            \"fatherName\": \"Test Father14\",\n            \"samagraId\": \"samagra-001\",\n            \"currentSchoolName\": \"ABC High School\",\n            \"currentSchoolAddress\": \"123 Main St, City, State\",\n            \"currentSchoolAddressDistrict\": \"District 1\",\n            \"currentClass\": \"10\",\n            \"previousYearMarks\": \"85\",\n            \"studentType\": \"Regular\",\n            \"aadharLast4Digits\": \"1234\",\n            \"caste\": \"General\",\n            \"income\": \"50000\",\n            \"gender\": \"Male\",\n            \"age\": 15,\n            \"disability\": false\n        },\n         \"schema\": \"[{\\\"name\\\": \\\"firstName\\\", \\\"value\\\": \\\"Test14\\\"}, {\\\"name\\\": \\\"middleName\\\", \\\"value\\\": \\\"Father14\\\"}, {\\\"name\\\": \\\"lastName\\\", \\\"value\\\": \\\"Student11\\\"}, {\\\"name\\\": \\\"gender\\\", \\\"value\\\": \\\"female\\\"}, {\\\"name\\\": \\\"class\\\", \\\"value\\\": \\\"10\\\"}, {\\\"name\\\": \\\"annualIncome\\\", \\\"value\\\": \\\"49000.00\\\"}, {\\\"name\\\": \\\"caste\\\", \\\"value\\\": \\\"meghwal\\\"}, {\\\"name\\\": \\\"disabled\\\", \\\"value\\\": \\\"no\\\"}, {\\\"name\\\": \\\"state\\\", \\\"value\\\": \\\"Rajasthan\\\"}, {\\\"name\\\": \\\"studentType\\\", \\\"value\\\": \\\"hostler\\\"}, {\\\"name\\\": \\\"bankAccountHolderName\\\", \\\"value\\\": \\\"Test Student1\\\"}, {\\\"name\\\": \\\"bankName\\\", \\\"value\\\": \\\"State Bank of India\\\"}, {\\\"name\\\": \\\"bankAccountNumber\\\", \\\"value\\\": \\\"6389393939\\\"}, {\\\"name\\\": \\\"bankIfscCode\\\", \\\"value\\\": \\\"SBIN0016165\\\"}, {\\\"name\\\": \\\"previousClassMarks\\\", \\\"value\\\": \\\"60\\\"}, {\\\"name\\\": \\\"mobile\\\", \\\"value\\\": \\\"8600775434\\\"}, {\\\"name\\\": \\\"sportsParticipationLevel\\\", \\\"value\\\": \\\"district\\\"}, {\\\"name\\\": \\\"benefit_id\\\", \\\"value\\\": \\\"PB-BTR-2024-12-02-000726\\\"}]\"\n    }\n}\n",
+									"contentType": "application/json",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/ranjile.v/Downloads/in.gov.uidai-ADHAR-6106e5922e690091012c0df5eadcdefb (1).json"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:8080/application/v1/_create",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"application",
+								"v1",
+								"_create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Application By ID",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"applicationId\":\"7ac2f7f0-95cc-4878-a425-45ce1f6dae9b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/application/v1/getByApplicationId",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"application",
+								"v1",
+								"getByApplicationId"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Check Status",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/vnd.api+json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"RequestInfo\": {\r\n    \"apiId\": \"application-services\",\r\n    \"ver\": \"1.0.0\",\r\n    \"ts\": 218973218,\r\n    \"action\": \"update\",\r\n    \"did\": \"ASdassad\",\r\n    \"key\": \"Asd\",\r\n    \"msgId\": \"update status\",\r\n    \"authToken\": \"token\",\r\n    \"userInfo\": {\r\n      \"id\": 24226,\r\n      \"uuid\": \"882f080d-6165-4620-92f5-a89a6cb1465a\",\r\n      \"userName\": \"amr001\",\r\n      \"name\": \"leela\",\r\n      \"mobileNumber\": \"9814424443\",\r\n      \"emailId\": \"leela@llgmail.com\",\r\n      \"type\": \"EMPLOYEE\",\r\n      \"active\": true,\r\n      \"tenantId\": \"pb.amritsar\"\r\n    }\r\n  },\r\n  \"applicationId\": \"96581f06-2c6e-4ea3-a794-fd1c2842cd16\",\r\n  \"status\": \"APPROVED\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/application/v1/_updatestatus",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"application",
+								"v1",
+								"_updatestatus"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Application",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/vnd.api+json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"RequestInfo\": {\r\n    \"apiId\": \"application-services\",\r\n    \"ver\": \"1.0.0\",\r\n    \"ts\": 218973218,\r\n    \"action\": \"update\",\r\n    \"did\": \"ASdassad\",\r\n    \"key\": \"Asd\",\r\n    \"msgId\": \"update status\",\r\n    \"authToken\": \"token\",\r\n    \"userInfo\": {\r\n      \"id\": 24226,\r\n      \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\r\n      \"userName\": \"amr001\",\r\n      \"name\": \"leela\",\r\n      \"mobileNumber\": \"9814424443\",\r\n      \"emailId\": \"leela@llgmail.com\",\r\n      \"type\": \"EMPLOYEE\",\r\n      \"active\": true,\r\n      \"tenantId\": \"pb.amritsar\"\r\n    }\r\n  },\r\n  \"applicationId\": \"a6bd9603-a53f-4611-a719-0b5a39f0f7a0\",\r\n  \"orderId\": \"9869\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://devpiramal.tekdinext.com/application/v1/_update",
+							"protocol": "http",
+							"host": [
+								"devpiramal",
+								"tekdinext",
+								"com"
+							],
+							"path": [
+								"application",
+								"v1",
+								"_update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Application By Order Id",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"orderId\":\"7\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/application/v1/getApplicationByOrderId",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"application",
+								"v1",
+								"getApplicationByOrderId"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Dashboard",
+			"item": [
+				{
+					"name": "Visual Representation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"benefitId\":\"PB-BTR-2024-11-28-000634\",\r\n    \"monthYear\":\"December 2024\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/benefits/v1/_visualRepresentation",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"benefits",
+								"v1",
+								"_visualRepresentation"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

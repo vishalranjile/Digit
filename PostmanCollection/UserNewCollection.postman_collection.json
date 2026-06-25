@@ -1,0 +1,491 @@
+{
+	"info": {
+		"_postman_id": "8dacc6ae-be43-4ad8-aad1-d8f0a8bc16da",
+		"name": "UserNewCollection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37342414",
+		"_collection_link": "https://decode-2526.postman.co/workspace/Piramal~af0eb870-5870-45ea-9e6f-fd74bb187d59/collection/35990911-8dacc6ae-be43-4ad8-aad1-d8f0a8bc16da?action=share&source=collection_link&creator=37342414"
+	},
+	"item": [
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Basic ZWdvdi11c2VyLWNsaWVudDo="
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "username",
+							"value": "rohitkumbhar19981",
+							"type": "text"
+						},
+						{
+							"key": "scope",
+							"value": "read",
+							"type": "text"
+						},
+						{
+							"key": "grant_type",
+							"value": "password",
+							"type": "text"
+						},
+						{
+							"key": "tenantId",
+							"value": "pg",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "Pass@1234",
+							"type": "text"
+						},
+						{
+							"key": "userType",
+							"value": "EMPLOYEE",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://devpiramal.tekdinext.com/user/oauth/token",
+					"protocol": "https",
+					"host": [
+						"devpiramal",
+						"tekdinext",
+						"com"
+					],
+					"path": [
+						"user",
+						"oauth",
+						"token"
+					],
+					"query": [
+						{
+							"key": "username",
+							"value": "rohitkumbhar1998",
+							"disabled": true
+						},
+						{
+							"key": "scope",
+							"value": "read",
+							"disabled": true
+						},
+						{
+							"key": "grant_type",
+							"value": "password",
+							"disabled": true
+						},
+						{
+							"key": "tenantId",
+							"value": "pb.amritsar",
+							"disabled": true
+						},
+						{
+							"key": "password",
+							"value": "Pass@1234",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CreateUser",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"requestInfo\": {\n        \"apiId\": \"Rainmaker\",\n        \"ver\": \".01\",\n        \"ts\": null,\n        \"action\": \"_create\",\n        \"did\": \"1\",\n        \"key\": \"\",\n        \"msgId\": \"20170310130900|en_IN\",\n        \"userInfo\": {\n            \"userName\": \"rohit.kumbhar\",\n            \"name\": \"Rohit\",\n            \"mobileNumber\": \"7219191429\",\n            \"emailId\": \"rohit.kumbhar@tekditechnologies.com\",\n            \"type\": \"EMPLOYEE\",\n            \"roles\": [\n                {\n                    \"name\": \"Employee\",\n                    \"code\": \"EMPLOYEE\",\n                    \"tenantId\": \"pg\"\n                }\n            ],\n            \"tenantId\": \"pg\"\n        }\n    },\n    \"user\": {\n        \"userName\": \"rohitkumbhar19981\",\n        \"name\": \"rohitkumbhar0434\",\n        \"gender\": \"Male\",\n        \"emailId\": \"rohitkumbhar043@gmail.com\",\n        \"mobileNumber\": \"7219191429\",\n        \"type\": \"EMPLOYEE\",\n        \"active\": true,\n        \"password\": \"Pass@1234\",\n        \"roles\": [\n            {\n                \"name\": \"Employee\",\n                \"code\": \"EMPLOYEE\",\n                \"tenantId\": \"pg\"\n            }\n        ],\n        \"tenantId\": \"pg\"\n    }\n}"
+				},
+				"url": {
+					"raw": "https://devpiramal.tekdinext.com/user/users/_createnovalidate",
+					"protocol": "https",
+					"host": [
+						"devpiramal",
+						"tekdinext",
+						"com"
+					],
+					"path": [
+						"user",
+						"users",
+						"_createnovalidate"
+					]
+				},
+				"description": "user create with no OTP validation"
+			},
+			"response": []
+		},
+		{
+			"name": "sendOtp",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"RequestInfo\": {\n    \"api_id\": \"1\",\n    \"ver\": \"1\",\n    \"ts\": null,\n    \"action\": \"create\",\n    \"did\": \"\",\n    \"key\": \"\",\n    \"msg_id\": \"\",\n    \"requester_id\": \"\",\n    \"auth_token\": \"{{devAuth}}\"\n  },\n  \"otp\": {\n  \t\"mobileNumber\": \"9404052047\",\n        \"type\": \"login\",\n        \"tenantId\": \"pb\",\n        \"userType\": \"CITIZEN\"\n  }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user-otp/v1/_send?tenantId=pb",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user-otp",
+						"v1",
+						"_send"
+					],
+					"query": [
+						{
+							"key": "tenantId",
+							"value": "pb"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "updatePassword",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \n  \"RequestInfo\" :{\n    \n  \"apiId\": \"ap.public\",\n    \"ver\": \"1\",\n    \"ts\": null,\n    \"action\": \"POST\",\n    \"did\": null,\n    \"key\": null,\n    \"authToken\" : \"5f4e603a-823c-4ae4-ab79-9a0cf1d6c4b6\",\n    \"userInfo\" :{\n      \n      \"id\" :23162\n    }\n    \n  },\n  \n    \"existingPassword\" : \"demo\",\n    \"newPassword\" : \"demo@123\",\n    \"tenantId\" : \"default\"\n\n} "
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/password/_update",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"password",
+						"_update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "profileUpdate",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"RequestInfo\": {\n    \"api_id\": \"1\",\n    \"ver\": \"1\",\n    \"ts\": null,\n    \"action\": \"create\",\n    \"did\": \"\",\n    \"key\": \"\",\n    \"msg_id\": \"\",\n   \"userInfo\" : {\n   \t\"id\" :22350\n   },\n    \"authToken\" : \"f66eb0c5-7d34-4952-8ddc-21e7876978a5\"\n  },\n     \"user\": {\n    \"id\": 23285,\n    \"name\": \"Soumitro Datta\",\n    \"username\":\"8095128807\",\n    \"emailId\": \"soumitro.datta@egovernments.org\",\n    \"tenantId\" : \"pb.amritsar\",\n    \"active\" : \"true\",\n    \"photo\" : \"0c194d1c-8a7d-495e-a569-a677c584496e\"\n  }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/profile/_update",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"profile",
+						"_update"
+					]
+				},
+				"description": "Create user with no validation"
+			},
+			"response": []
+		},
+		{
+			"name": "updateNoValidate",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"user\": {\n        \"id\": 24226,\n        \"uuid\": \"11b0e02b-0145-4de2-bc42-c97b96264807\",\n        \"userName\": \"amr001\",\n        \"name\": \"leela\",\n        \"mobileNumber\": \"9814424443\",\n        \"emailId\": \"leela@llgmail.com\",\n        \"locale\": null,\n        \"type\": \"EMPLOYEE\",\n        \"roles\": [\n            {\n                \"name\": \"NoC counter employee\",\n                \"code\": \"NOC_CEMP\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Grievance Routing Officer\",\n                \"code\": \"GRO\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"WS Document Verifier\",\n                \"code\": \"WS_DOC_VERIFIER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"TL Field Inspector\",\n                \"code\": \"TL_FIELD_INSPECTOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"BPA Field Inspector\",\n                \"code\": \"BPA_FIELD_INSPECTOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"TL Approver\",\n                \"code\": \"TL_APPROVER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"BPA Services Approver\",\n                \"code\": \"BPA_APPROVER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Field Employee\",\n                \"code\": \"FEMP\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Counter Employee\",\n                \"code\": \"CEMP\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"WS Counter Employee\",\n                \"code\": \"WS_CEMP\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"BPAREG Approver\",\n                \"code\": \"BPAREG_APPROVER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"WS Field Inspector\",\n                \"code\": \"WS_FIELD_INSPECTOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Collection Operator\",\n                \"code\": \"COLL_OPERATOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"TL doc verifier\",\n                \"code\": \"TL_DOC_VERIFIER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"CSC Collection Operator\",\n                \"code\": \"CSC_COLL_OPERATOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Employee\",\n                \"code\": \"EMPLOYEE\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"TL Counter Employee\",\n                \"code\": \"TL_CEMP\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"TL Creator\",\n                \"code\": \"TL_CREATOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"BPAREG doc verifier\",\n                \"code\": \"BPAREG_DOC_VERIFIER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Customer Support Representative\",\n                \"code\": \"CSR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"NoC counter Approver\",\n                \"code\": \"NOC_APPROVER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"WS Approver\",\n                \"code\": \"WS_APPROVER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"BPA Services verifier\",\n                \"code\": \"BPA_VERIFIER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"NoC Field Inpector\",\n                \"code\": \"NOC_FIELD_INSPECTOR\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Grievance Officer\",\n                \"code\": \"GO\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Super User\",\n                \"code\": \"SUPERUSER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"Super User\",\n                \"code\": \"SUPERUSER\",\n                \"tenantId\": \"pb\"\n            },\n            {\n                \"name\": \"NOC Department Approver\",\n                \"code\": \"NOC_DEPT_APPROVER\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"WS Clerk\",\n                \"code\": \"WS_CLERK\",\n                \"tenantId\": \"pb.amritsar\"\n            },\n            {\n                \"name\": \"NoC Doc Verifier\",\n                \"code\": \"NOC_DOC_VERIFIER\",\n                \"tenantId\": \"pb.amritsar\"\n            }\n        ],\n        \"active\": true,\n        \"tenantId\": \"pb.amritsar\"\n    },\n    \"RequestInfo\": {\n        \"apiId\": \"org.egov.pt\",\n        \"ver\": \"1.0\",\n        \"ts\": \"27-06-2017 10:30:12\",\n        \"action\": \"asd\",\n        \"did\": \"4354648646\",\n        \"key\": \"xyz\",\n        \"msgId\": \"654654\",\n        \"requesterId\": \"61\",\n        \"authToken\": \"{{devAuth}}\"\n    }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/users/_updatenovalidate",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"users",
+						"_updatenovalidate"
+					]
+				},
+				"description": "Create user with no validation"
+			},
+			"response": []
+		},
+		{
+			"name": "access_token",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"RequestInfo\": {\n    \"apiId\": \"apiId\",\n    \"ver\": \"version\",\n    \"action\": \"action\",\n    \"did\": \"did\",\n    \"key\": \"key\",\n    \"msgId\": \"msgId\",\n    \"requesterId\": \"requestId\",\n    \"authToken\": \"28b16de7-b1f4-4549-bbbe-5ee0f1b29697\"\n  }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/_details?access_token=28b16de7-b1f4-4549-bbbe-5ee0f1b29697",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"_details"
+					],
+					"query": [
+						{
+							"key": "access_token",
+							"value": "28b16de7-b1f4-4549-bbbe-5ee0f1b29697"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CreateCitizen",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"RequestInfo\": {\n    \"apiId\": \"ap.public\",\n    \"ver\": \"1\",\n    \"ts\": \"\",\n    \"action\": \"POST\",\n    \"did\": null,\n    \"key\": null,\n    \"msgId\": \"8c11c5ca-03bd-11e7-93ae-92361f002671\",\n    \"userInfo\": {\n    \t\"id\" : 32\n    },\n    \"authToken\": \"7eebe216-4ab6-480f-93b5-06f9be718d12\"\n  },\n  \"User\": {\n     \"username\" : \"99887766555\",\n     \"name\":\"Vishal\",\n     \"tenantId\" : \"pb.chandigarh\",\n     \"otpReference\" : \"32153\",\n    \"mobileNumber\": \"99887766551\"\n  \t\n  }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/citizen/_create",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"citizen",
+						"_create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdatePasswordWithNoLogin",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\t\n\t\"RequestInfo\" :{\n\t\t\n\t\"apiId\": \"ap.public\",\n    \"ver\": \"1\",\n    \"ts\": null,\n    \"action\": \"POST\",\n    \"did\": null,\n    \"key\": null,\n    \"authToken\" : \"be9e14f5-313e-41ae-98c8-1fec07bc7035\",\n    \"userInfo\" :{\n    \t\n    \t\"id\" :24697\n    }\n},\n\t\"otpReference\": \"69870\",\n    \"userName\" : \"testemployee1\",\n    \"newPassword\" : \"demo\",\n    \"tenantId\" :\"default\"\n} "
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/password/nologin/_update",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"password",
+						"nologin",
+						"_update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://egov-micro-qa.egovernments.org/user/_details?access_token",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "CORRELATION_ID",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n \"RequestInfo\": {\n   \"apiId\": \"apiId\",\n   \"ver\": \"version\",\n   \"action\": \"action\",\n   \"did\": \"did\",\n   \"key\": \"key\",\n   \"msgId\": \"msgId\",\n   \"requesterId\": \"requestId\",\n   \"authToken\": \"7587f071-2779-451c-90da-6c21f375f847\"\n }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user/_details?access_token=40461b1b-5ff5-456e-bbef-17353239a712",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user",
+						"_details"
+					],
+					"query": [
+						{
+							"key": "access_token",
+							"value": "40461b1b-5ff5-456e-bbef-17353239a712"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login otp",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "authority",
+						"value": "egov-micro-dev.egovernments.org"
+					},
+					{
+						"key": "accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "user-agent",
+						"value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.106 Safari/537.36"
+					},
+					{
+						"key": "content-type",
+						"value": "application/json;charset=UTF-8"
+					},
+					{
+						"key": "origin",
+						"value": "https://egov-micro-dev.egovernments.org"
+					},
+					{
+						"key": "sec-fetch-site",
+						"value": "same-origin"
+					},
+					{
+						"key": "sec-fetch-mode",
+						"value": "cors"
+					},
+					{
+						"key": "sec-fetch-dest",
+						"value": "empty"
+					},
+					{
+						"key": "referer",
+						"value": "https://egov-micro-dev.egovernments.org/citizen/user/login"
+					},
+					{
+						"key": "accept-language",
+						"value": "en-GB,en-US;q=0.9,en;q=0.8"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"RequestInfo\": {\n        \"apiId\": \"Rainmaker\",\n        \"ver\": \".01\",\n        \"ts\": \"\",\n        \"action\": \"token\",\n        \"did\": \"1\",\n        \"key\": \"\",\n        \"msgId\": \"20170310130900|en_IN\",\n        \"authToken\": null\n    },\n    \"otp\": {\n        \"mobileNumber\": \"9404052047\",\n        \"type\": \"login\",\n        \"tenantId\": \"pb\",\n        \"userType\": \"CITIZEN\"\n    }\n}"
+				},
+				"url": {
+					"raw": "https://dev.digit.org/user-otp/v1/_send?tenantId=pb",
+					"protocol": "https",
+					"host": [
+						"dev",
+						"digit",
+						"org"
+					],
+					"path": [
+						"user-otp",
+						"v1",
+						"_send"
+					],
+					"query": [
+						{
+							"key": "tenantId",
+							"value": "pb"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
